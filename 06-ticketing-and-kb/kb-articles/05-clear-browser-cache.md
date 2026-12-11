@@ -20,8 +20,6 @@ In our test, the page kept showing Version 1 after the server had changed to Ver
 
 ![Delete browsing data window at the address edge://settings/clearBrowserData, with no items ticked](../images/jsm-kb-05-dialog.png)
 
-![Edge menu open with Delete browsing data (Ctrl+Shift+Delete) listed](../images/jsm-kb-05-menu.png)
-
 **Step 2: Choose the time range and items.** Open the **Time range** list and select **All time**. Tick **Cookies and other site data** and **Cached images and files**. Leave **Browsing history** unticked unless you want it cleared too. Scroll down the list to check the other items, and leave **Passwords** and **Autofill form data** unticked.
 
 ![Delete browsing data window with Time range set to All time, Cookies and other site data and Cached images and files ticked](../images/jsm-kb-05-options.png)
